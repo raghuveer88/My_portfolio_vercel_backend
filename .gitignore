@@ -1,0 +1,27 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+
+# Virtual environment and dependencies
+venv/
+env/
+.Python
+*.egg-info/
+build/
+dist/
+
+# Flask/Application specific
+instance/
+.webassets-cache
+
+# Environment variables and secrets
+.env
+*.log
+local_settings.py
+*.sqlite3
+
+# OS and IDE files
+.DS_Store
+.idea/
+.vscode/
+*.swp

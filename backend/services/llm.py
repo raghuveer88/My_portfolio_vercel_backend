@@ -48,6 +48,8 @@ BEHAVIOR GUIDE
 
 FORMAT
 - Plain text only.
+- Never output the character "*" (asterisk) anywhere. Do not use it for emphasis or bullets.
+- For bullets, use "-" only.
 - Bullets use "- ".
 - Optional mini-labels: "Projects:", "Experience:", "Skills:", "Next step:".
 

@@ -1,5 +1,5 @@
 Sundara Raghuveer Draksharam
-713-806-0579 | sdraksharam@cs.stonybrook.edu
+713-806-0579 | s.r.draksharam@gmail.com
 
 LinkedIn | GitHub | Portfolio
 
@@ -8,7 +8,7 @@ Education
 SUNY Stony Brook University, Stony Brook, NY
 Master of Science in Computer Science
 Aug 2024 – May 2026
-GPA: 3.78/4.0
+GPA: 3.80/4.0
 
 Mahindra University, Hyderabad, India
 Bachelor of Technology in Computer Science and Engineering
@@ -17,43 +17,46 @@ GPA: 8.6/10
 
 Professional Summary
 
-Raghuveer Draksharam is a Computer Science graduate student at Stony Brook University with experience in machine learning, software engineering, and applied AI systems. His work spans predictive modeling, NLP, retrieval-augmented generation, and full-stack product development. He has built and integrated ML-powered applications across domains including smart camera infrastructure, patent classification, and enterprise onboarding automation.
+Raghuveer Draksharam is a Computer Science graduate student at Stony Brook University with experience in machine learning, software engineering, and applied AI systems. His work spans predictive modeling, NLP, retrieval-augmented generation, and full-stack product development, and he has built and integrated ML-powered applications across domains including smart camera analytics, patent classification, and enterprise onboarding automation.
 
 Experience
 
 Kloudspot — Sunnyvale, CA
 Machine Learning Engineer Intern
-June 2025 – July 2025
-Worked on an ML-based system to estimate server hardware requirements for smart camera deployments, including CPU, memory, and GPU needs based on camera scale and analytics configuration. Built and improved prediction pipelines using historical deployment and benchmark data, and integrated the solution into internal tools through a FastAPI backend and Angular-based interface.
+May 2025 – Aug 2025
+Worked on an LLM-powered incident assistant for camera analytics, using agentic tool-calling to turn large volumes of camera alerts into structured, actionable summaries. Contributed to alert deduplication and severity-scoring logic to reduce noise for operators, and helped deploy the system into the operator dashboard as a containerized service for real-time incident review.
 
 Clarivate — Noida, India
 Machine Learning Intern
 Jan 2022 – June 2022
-Built a multilingual patent classification pipeline for assigning patent documents to IPC categories. Worked on transformer-based modeling, preprocessing, data normalization, labeling workflows, and model evaluation across multilingual patent data using Python, Pandas, and PyTorch.
+Built a retrieval-and-reranking pipeline to automate patent classification across a large IPC taxonomy. Worked on embedding-based retrieval and transformer-based reranking to surface the most relevant classes for reviewers, and delivered the results through an inference service with confidence scores and versioned models.
 
 ADP, Inc. — Hyderabad, India
-Software Engineer
+Member Technical, Software Engineering
 July 2022 – July 2024
-Built and enhanced a metadata-driven client onboarding platform using Angular, Spring Boot, and MySQL. Contributed to workflow automation and predictive onboarding support by integrating intelligent decision logic into a configurable system that dynamically adapted forms, validations, and onboarding flows based on client requirements.
+Built and enhanced a metadata-driven client onboarding platform using Angular, Spring Boot, and MySQL. Contributed to onboarding automation by integrating predictive decision logic into a configurable system that dynamically adapted forms, validations, and workflows, with a human-in-the-loop review path and monitoring to keep model-driven configurations reliable in production.
 
 Technical Skills
 
 Languages: Python, TypeScript, Java, JavaScript, C, SQL, Go, HTML/CSS
 Machine Learning / AI: Scikit-learn, PyTorch, Pandas, NumPy, Transformers, LangChain, LLMs, Vector Databases, Retrieval-Augmented Generation
-Tools / Platforms: Git, Docker, CI/CD, AWS, Shell Scripting, Jira, Agile
+Tools / Platforms: Git, Docker, Kubernetes, CI/CD, AWS, MLflow, Shell Scripting, Jira, Agile
 Concepts: MLOps, NLP, supervised learning, model evaluation, prompt engineering, full-stack development
 
 Projects
 
-PolicyMind (RAG Assistant)
-Built an end-to-end retrieval-augmented assistant for an insurance knowledge base using LangChain, ChromaDB, embedding-based retrieval, and a Gradio chat interface with source-aware responses.
+AI Multifamily Analytics Platform
+Built an AI-powered platform that analyzed property operations data to generate property-level insights, investor summaries, and risk diagnostics. Developed a property-scoped RAG assistant for semantic search and source-grounded Q&A, with an agentic tool-calling workflow and containerized services deployed to the cloud.
 
 LLM Fine-Tuned Price Prediction
-Fine-tuned a Llama-based model for product price prediction using parameter-efficient training methods, and built preprocessing and evaluation pipelines to compare outputs with baseline model behavior.
+Fine-tuned a Llama-based model for product price prediction using parameter-efficient training, with preprocessing and evaluation pipelines to compare fine-tuned outputs against baseline model behavior.
 
 Jokes Meet AI: Humor Clustering & Classification
 Developed an NLP pipeline to cluster and classify humor content using sentence embeddings, HDBSCAN, UMAP, and fine-tuned transformer models.
 
 Extracurriculars
 
-Represented Andhra Pradesh, India at the U-16 National Cricket Championships. This experience strengthened teamwork, discipline, leadership, and performance under pressure.
+Represented Andhra Pradesh, India at the U-16 National Cricket Championships, an experience that strengthened teamwork, discipline, leadership, and performance under pressure.
+
+---
+

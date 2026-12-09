@@ -16,5 +16,5 @@ python app.py
 Health check: http://localhost:5000/api/health
 
 ## Notes
-- Update knowledge in `../data/knowledge/*` (resume.txt, linkedin.txt, profile.json)
+- Update knowledge in `../data/knowledge/*` (resume.txt, linkedin.txt, profile.json); see the README there for the editing rules
 - Frontend calls `http://localhost:5000/api/chat` in local dev; update `CHAT_API_URL` in script.js for prod.

@@ -17,6 +17,8 @@ CORS(app, resources={r"/api/*": {"origins": cors_origins}})
 # project root is one level above /backend
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 
+MAX_CHARS_PER_MESSAGE = 2000
+
 @app.get("/api/health")
 def health():
     return jsonify({"ok": True})
@@ -29,8 +31,22 @@ def chat():
     if not isinstance(messages, list) or len(messages) == 0:
         return jsonify({"error": "messages must be a non-empty list"}), 400
 
+    # Only plain user/assistant turns from the browser: a visitor can't add
+    # their own "system" instructions or oversized messages.
+    messages = [
+        {"role": m["role"], "content": m["content"][:MAX_CHARS_PER_MESSAGE]}
+        for m in messages
+        if isinstance(m, dict)
+        and m.get("role") in ("user", "assistant")
+        and isinstance(m.get("content"), str)
+        and m["content"].strip()
+    ]
+
     # Clamp message count for safety
     messages = messages[-Config.MAX_MESSAGES:]
+
+    if not messages or messages[-1]["role"] != "user":
+        return jsonify({"error": "the last message must be a user message"}), 400
 
     if not Config.OPENAI_API_KEY or Config.OPENAI_API_KEY == "your_key_here":
         return jsonify({
@@ -50,7 +66,8 @@ def chat():
         )
         return jsonify({"reply": reply})
     except Exception as e:
-        return jsonify({"error": "LLM request failed", "detail": str(e)}), 500
+        app.logger.exception("LLM request failed: %s", e)
+        return jsonify({"error": "LLM request failed"}), 500
 
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=Config.PORT, debug=True)

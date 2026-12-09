@@ -1,62 +1,113 @@
-Sundara Raghuveer Draksharam
-713-806-0579 | s.r.draksharam@gmail.com
+Raghuveer Draksharam (full name: Sundara Raghuveer Draksharam)
+Software Engineer and ML Engineer
 
-LinkedIn | GitHub | Portfolio
+Email: s.r.draksharam@gmail.com
+Phone: (713) 806-0579
+LinkedIn: https://www.linkedin.com/in/raghuveer-draksharam/
+GitHub: https://github.com/raghuveer88
+Portfolio: https://raghuveer-draksharam.netlify.app/
+Open to relocation.
 
-Education
+SUMMARY
 
-SUNY Stony Brook University, Stony Brook, NY
+Software engineer with machine learning experience and an MS in Computer Science from Stony Brook University (May 2026). Builds backend services and APIs, web applications, and LLM applications (RAG and tool-calling) that stay grounded in real data. Industry experience at ADP, Clarivate and Kloudspot. Looking for software engineering and ML engineering roles.
+
+EDUCATION
+
+Stony Brook University (SUNY), Stony Brook, NY
 Master of Science in Computer Science
 Aug 2024 – May 2026
-GPA: 3.80/4.0
+GPA: 3.80/4.00
 
-Mahindra University, Hyderabad, India
+Mahindra University (Mahindra École Centrale), Hyderabad, India
 Bachelor of Technology in Computer Science and Engineering
 Aug 2018 – May 2022
 GPA: 8.6/10
 
-Professional Summary
+EXPERIENCE
 
-Raghuveer Draksharam is a Computer Science graduate student at Stony Brook University with experience in machine learning, software engineering, and applied AI systems. His work spans predictive modeling, NLP, retrieval-augmented generation, and full-stack product development, and he has built and integrated ML-powered applications across domains including smart camera analytics, patent classification, and enterprise onboarding automation.
-
-Experience
-
-Kloudspot — Sunnyvale, CA
-Machine Learning Engineer Intern
+Kloudspot
+Software Engineer Intern
+Sunnyvale, CA
 May 2025 – Aug 2025
-Worked on an LLM-powered incident assistant for camera analytics, using agentic tool-calling to turn large volumes of camera alerts into structured, actionable summaries. Contributed to alert deduplication and severity-scoring logic to reduce noise for operators, and helped deploy the system into the operator dashboard as a containerized service for real-time incident review.
+- Worked on Kloudspot's spatial-analytics platform, which uses sensor and camera data to understand how physical spaces are used.
+- Built and shipped production features for the platform as part of an Agile engineering team.
+- Paid close attention to reliability: validating inputs and handling incomplete data so the product never shows unreliable results.
 
-Clarivate — Noida, India
-Machine Learning Intern
-Jan 2022 – June 2022
-Built a retrieval-and-reranking pipeline to automate patent classification across a large IPC taxonomy. Worked on embedding-based retrieval and transformer-based reranking to surface the most relevant classes for reviewers, and delivered the results through an inference service with confidence scores and versioned models.
+ADP, Inc.
+Software Engineer (Member Technical)
+Hyderabad, India
+Jul 2022 – Jul 2024
+- Worked on ADP's human capital management (HCM) platform, building features for HR users and enterprise clients.
+- Developed backend services and APIs for the platform. Tech used on the job included Java, Spring Boot, Python, SQL databases and Redis.
+- Wrote automated unit, integration and regression tests that ran in the team's CI/CD pipeline.
+- Worked across the full development lifecycle in Agile teams, partnering with product, QA, data and security colleagues.
 
-ADP, Inc. — Hyderabad, India
-Member Technical, Software Engineering
-July 2022 – July 2024
-Built and enhanced a metadata-driven client onboarding platform using Angular, Spring Boot, and MySQL. Contributed to onboarding automation by integrating predictive decision logic into a configurable system that dynamically adapted forms, validations, and workflows, with a human-in-the-loop review path and monitoring to keep model-driven configurations reliable in production.
+Clarivate
+Software Engineer Intern
+Noida, India
+Jan 2022 – Jun 2022
+- Worked on an internal machine-learning platform that suggests International Patent Classification (IPC) codes for patents, supporting a reviewer-assisted classification workflow. The platform used NLP-based retrieval and ranking.
+- Built Python/FastAPI services that connected the review workflow to the classification models and returned ranked code suggestions.
+- Helped move a largely manual classification process toward an automated, reviewer-assisted one.
 
-Technical Skills
+TECHNICAL SKILLS
 
-Languages: Python, TypeScript, Java, JavaScript, C, SQL, Go, HTML/CSS
-Machine Learning / AI: Scikit-learn, PyTorch, Pandas, NumPy, Transformers, LangChain, LLMs, Vector Databases, Retrieval-Augmented Generation
-Tools / Platforms: Git, Docker, Kubernetes, CI/CD, AWS, MLflow, Shell Scripting, Jira, Agile
-Concepts: MLOps, NLP, supervised learning, model evaluation, prompt engineering, full-stack development
+Languages: Python, Java, TypeScript, JavaScript, SQL, Go, C, HTML/CSS
+Backend and web: FastAPI, Spring Boot, Node.js, Express, REST APIs, microservices, WebSockets, Angular, React
+AI and ML: PyTorch, Hugging Face Transformers, scikit-learn, fine-tuning (LoRA/QLoRA), RAG, LLM tool-calling and agents (LangGraph, LangChain), vector databases (ChromaDB, FAISS, pgvector), OpenAI APIs, model evaluation
+Data: PostgreSQL, MySQL, MongoDB, Redis, Snowflake, Kafka, Pandas, NumPy
+Cloud and DevOps: AWS, Google Cloud, Docker, Kubernetes, CI/CD (GitHub Actions, Jenkins), Git, Linux, MLflow
+Testing: JUnit, pytest, Jasmine, Selenium; unit, integration and regression testing
+Ways of working: Agile/Scrum, code reviews, object-oriented design
 
-Projects
+PROJECTS
 
-AI Multifamily Analytics Platform
-Built an AI-powered platform that analyzed property operations data to generate property-level insights, investor summaries, and risk diagnostics. Developed a property-scoped RAG assistant for semantic search and source-grounded Q&A, with an agentic tool-calling workflow and containerized services deployed to the cloud.
+Asset AI (2025, personal) – github.com/raghuveer88/Asset_project
+An AI analyst for apartment (multifamily) portfolios.
+- Answers plain-English questions about property operations, leasing and rent-roll data.
+- LLM tool-calling chooses from allow-listed tools while the database computes every number, so answers stay grounded in real data; RAG over property web pages with ChromaDB.
+- FastAPI and MySQL backend with a web dashboard, packaged with Docker and deployed to the cloud with CI/CD.
+- Also fine-tuned an open-source Llama model with QLoRA to drive the agent's tools.
 
-LLM Fine-Tuned Price Prediction
-Fine-tuned a Llama-based model for product price prediction using parameter-efficient training, with preprocessing and evaluation pipelines to compare fine-tuned outputs against baseline model behavior.
+AI Knowledge Worker (2025, personal) – github.com/raghuveer88/RAG_for_documents
+Ask your company documents anything: chunks, embeds and retrieves from ChromaDB, then answers with context in a Gradio chat.
 
-Jokes Meet AI: Humor Clustering & Classification
-Developed an NLP pipeline to cluster and classify humor content using sentence embeddings, HDBSCAN, UMAP, and fine-tuned transformer models.
+LLM Price Predictor (2025, course) – github.com/raghuveer88/QLORA-Price-prredictor
+Llama 3.2 3B fine-tuned with QLoRA on 200K product descriptions to estimate what things cost.
 
-Extracurriculars
+Jokes Meet AI (2025, course) – github.com/raghuveer88/Joke-Clustering-and-Predictions
+1M+ jokes embedded with Sentence-BERT, 15 humor clusters via UMAP + HDBSCAN, and a DistilBERT classifier at 83.1% accuracy.
 
-Represented Andhra Pradesh, India at the U-16 National Cricket Championships, an experience that strengthened teamwork, discipline, leadership, and performance under pressure.
+ICC World Cup 2019 Predictor (2019, campus) – github.com/raghuveer88/ICC-2019-WC-prediction
+Calibrated match-win probabilities from Elo, form and venue features, plus Monte Carlo tournament odds.
 
----
+Hybrid DASH + P2P Video (2025, campus) – github.com/raghuveer88/Collaborative-Video-Delivey-Merging-Dash-and-P2P
+MPEG-DASH streaming where WebRTC peers share video segments, with an instant CDN fallback when peers drop.
 
+Shell in C (2025, campus) – github.com/raghuveer88/Shell-in-c
+A Unix-style shell with parsing, history recall, background jobs and signal-safe job control on fork/exec.
+
+Faculty Availability Forum (2021, campus)
+React, Node.js, Express and MongoDB app with live faculty availability over WebSockets and discussion threads. Student wait times went from hours to minutes.
+
+Rental Bike Tracker (2021, campus)
+Mobile and web bike rentals with fare estimates, route optimisation, Google Maps and a virtual wallet.
+
+Also built:
+- A usage-based billing platform: multi-tenant NestJS APIs with a PostgreSQL ledger, Amazon SQS and Stripe test-mode payments, designed so retries and duplicate webhooks never double-charge.
+- A multi-tenant LLM gateway in Go: one streaming API in front of OpenAI and Anthropic, with per-tenant keys, token budgets, Redis rate limits and failover when a provider is down.
+
+ACHIEVEMENTS AND ACTIVITIES
+
+- Represented Andhra Pradesh at the U-16 National Cricket Championships.
+- Captain and club head of the university cricket team; led 20+ players to an inter-university championship.
+- Hackathon finalist, 3rd place: built a hybrid movie recommender in 24 hours.
+- Certifications: AI Engineer Core Track (LLM engineering, RAG, QLoRA, agents); AI Engineer Agentic Track (agents and MCP); AI Engineer Production Track (deploying LLMs and agents at scale).
+
+ANSWERING NOTES (for RaghuveerAI)
+
+- Experience: share the company, title, dates, location and the lines written above, and nothing beyond them. No numbers or metrics for any job, no internal project or team names, and no claims about who built which part.
+- If someone wants more detail about a job (metrics, architecture, which tools were used for a particular piece, "did you build X"), say Raghuveer is happy to walk through it in a conversation, and share how to reach him.
+- If someone asks for his resume, or asks anything about his resume (versions, PDFs, specific lines on it), don't discuss it. Say they can get his resume by reaching out to him directly, and share how to reach him.
+- Projects: use the descriptions above.

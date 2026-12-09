@@ -1,68 +1,52 @@
-## Page 1
+LINKEDIN PROFILE
 
-# Contact
+Name: Raghuveer Draksharam
+Headline: Software Engineer and ML Engineer | MS Computer Science, Stony Brook University | Previously at ADP, Clarivate and Kloudspot
+Location: United States (open to relocation)
+LinkedIn: https://www.linkedin.com/in/raghuveer-draksharam/
+Email: s.r.draksharam@gmail.com
 
-s.r.draksharam@gmail.com  or student email - sundararaghuve.draksharam@stonybrook.edu
+ABOUT
 
-www.linkedin.com/in/raghuveerdaksharam (LinkedIn)
+Software engineer with machine learning experience and an MS in Computer Science from Stony Brook University (May 2026). I build backend services and APIs, web applications, and LLM applications that stay grounded in real data. Playing cricket at a national level taught me teamwork, perseverance and dedication, and I bring the same qualities to every team I work with. I'm looking for software engineering and ML engineering roles.
 
-# Top Skills
+TOP SKILLS
 
-Fine Tuning
-Agentic AI Development
-Vector Databases
+Backend development and APIs (Python, Java)
+Machine learning
+LLM applications (RAG, agents, fine-tuning)
 
-# Certifications
+CERTIFICATIONS
 
-AI Engineer Core Track: LLM Engineering, RAG, QLORA, Agents
+AI Engineer Core Track: LLM Engineering, RAG, QLoRA, Agents
 AI Engineer Agentic Track: The Complete Agent & MCP Course
 AI Engineer Production Track: Deploy LLMs & Agents at Scale
 
+EXPERIENCE
 
-# Summary
-
-As a computer science graduate with a passion for programming and an enthusiasm for exploring new technologies, I am driven to continually learn and grow in my field. My experience playing cricket at a national level has taught me the value of teamwork, perseverance, and dedication - qualities that I bring to all aspects of my professional and personal life. I am excited about the opportunities that lie ahead and am eager to continue expanding my skills and knowledge while enjoying the journey along the way.
-
----
-
-# Experience
-
-**Kloudspot**
+Kloudspot
 Software Engineer Intern
-May 2025 - Aug 2025 
-California, United States
+May 2025 – Aug 2025
+Sunnyvale, CA, United States
 
-**ADP India**
-Software Developer
-July 2022 - July 2024 
-Hyderabad, Telangana, India
+ADP, Inc.
+Software Engineer (Member Technical)
+Jul 2022 – Jul 2024
+Hyderabad, India
 
-**Clarivate**
-Intern
-January 2022 - July 2022
-Noida, Uttar Pradesh, India
+Clarivate
+Software Engineer Intern
+Jan 2022 – Jun 2022
+Noida, India
 
+EDUCATION
 
----
+Stony Brook University (SUNY)
+Master of Science in Computer Science
+Aug 2024 – May 2026
+GPA: 3.80/4.00
 
-# Education
-
-Raghuveer Draksharam
-Prev SWE @ADP | Masters in Computer Science at Stony Brook University
-United States
-
-&lt;page_number&gt;Page 1 of 2&lt;/page_number&gt;
-
----
-
-
-## Page 2
-
-Stony Brook University
-Master's degree, Computer Science · GPA 3.8 (August 2024 - May 2026)
-
-Mahindra École Centrale
-Bachelor of Technology - BTech, Computer Science · (June 2018 - May 2022)
-
-&lt;page_number&gt;Page 2 of 2&lt;/page_number&gt;
-
+Mahindra University (Mahindra École Centrale)
+Bachelor of Technology in Computer Science and Engineering
+Aug 2018 – May 2022
+GPA: 8.6/10
